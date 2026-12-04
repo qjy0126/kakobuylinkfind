@@ -2,9 +2,9 @@
 
 独立目录站，域名 [kakobuylinkfind.com](https://kakobuylinkfind.com)。
 
-信息架构参考 [kakobuyqcsheets.com](https://kakobuyqcsheets.com/)（分类、QC、FAQ、链接转换），视觉与文案独立：青绿强调色、全宽 Hero、品牌名 **Kakobuy Spreadsheet**。
+品牌 **Kakobuy Spreadsheet**：分类浏览、QC 预览、FAQ、链接转换；首页视觉参考 kakobuywithqc，功能基于 kakobuyqclink 静态站。
 
-产品图与 `catalog.js` 暂与同目录 `kakobuyqcsheets` 共享（符号链接）。上线前如需独立仓库可再复制并跑 `scripts/build_seo_pages.py`。
+商品图走 CDN：`https://cdn.jsdelivr.net/gh/qjy0126/kakobuyqcsheets@main/`。邀请码 `9v88f`，优惠码 `KAKOCARE`。
 
 ## 本地预览
 
@@ -17,4 +17,4 @@ python3 -m http.server 5175
 
 ## 上线
 
-`CNAME` 已写成 `kakobuylinkfind.com`。可用 Cloudflare Wrangler（见 `wrangler.toml`）或 GitHub Pages。
+`CNAME` / `wrangler.toml` 已指向 `kakobuylinkfind.com`。Cloudflare Wrangler 或 GitHub Pages 部署前请确认 DNS。

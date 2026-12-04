@@ -18,7 +18,7 @@ TODAY = "2026-10-22"
 BASE_SCRIPT = """  <script>
   (function () {
     var p = location.pathname || "/";
-    var m = p.match(/^(\\/kakobuyqclink)(?=\\/|$)/i);
+    var m = p.match(/^(\\/kakobuylinkfind)(?=\\/|$)/i);
     var b = document.createElement("base");
     b.href = (m ? m[1] : "") + "/";
     document.head.insertBefore(b, document.head.firstChild);
