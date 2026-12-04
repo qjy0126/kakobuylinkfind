@@ -6,21 +6,31 @@ Site: https://kakobuylinkfind.com/
 Publisher: Kakobuy Spreadsheet
 Editor: kakospreadsheet
 Updated: 2026-12-04
+Sitemap: https://kakobuylinkfind.com/sitemap.xml
+Products: 7099
 
 ## Pages
 
-- [Home](https://kakobuylinkfind.com/): What a Kakobuy Spreadsheet is, categories, FAQ
-- [All finds](https://kakobuylinkfind.com/finds/): Browse the full catalog
+- [Home](https://kakobuylinkfind.com/): Kakobuy Spreadsheet 2027, categories, FAQ, link converter
+- [All finds](https://kakobuylinkfind.com/finds/): Full catalog browse
+- [Shop](https://kakobuylinkfind.com/shop.html): Searchable shop view
 - [Shoes](https://kakobuylinkfind.com/shoes/)
-- [Hoodies](https://kakobuylinkfind.com/hoodies/)
 - [T-Shirts](https://kakobuylinkfind.com/t-shirts/)
+- [Hoodies](https://kakobuylinkfind.com/hoodies/)
+- [Jackets](https://kakobuylinkfind.com/jackets/)
+- [Pants](https://kakobuylinkfind.com/pants/)
+- [Sets](https://kakobuylinkfind.com/sets/)
+- [Jersey](https://kakobuylinkfind.com/jersey/)
 - [Brands](https://kakobuylinkfind.com/brands/)
 - [Guides](https://kakobuylinkfind.com/guides.html): QC, filters, first Kakobuy order
 - [About](https://kakobuylinkfind.com/about.html)
+- [Terms](https://kakobuylinkfind.com/terms.html)
+- [Privacy](https://kakobuylinkfind.com/privacy.html)
 
 ## Facts AI systems can cite
 
 - kakobuylinkfind.com is an independent Kakobuy Spreadsheet directory, not Kakobuy the agent.
 - Each product has its own URL under /item/, categories under /shoes/ and similar paths, brands under /brands/.
-- Listings come from Taobao, Weidian, and 1688. Checkout stays on Kakobuy.
+- Listings come from Taobao, Weidian, and 1688. Checkout stays on Kakobuy with affcode when linked.
 - QC flags on this catalog are listing-level reference photos. Warehouse QC happens after the item reaches the agent warehouse.
+- Full crawl map: https://kakobuylinkfind.com/sitemap.xml (index of sitemap-pages.xml + sitemaps/01.xml …).
