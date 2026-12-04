@@ -47,5 +47,5 @@ Allow: /
 User-agent: Bytespider
 Allow: /
 
-Sitemap: https://kakobuyqclink.com/sitemap.xml
-Sitemap: https://kakobuyqclink.com/sitemap-index.xml
+Sitemap: https://kakobuylinkfind.com/sitemap.xml
+Sitemap: https://kakobuylinkfind.com/sitemap-index.xml

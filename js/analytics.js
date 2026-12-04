@@ -1,4 +1,4 @@
-/* kakobuyqclink — GA4 / Firebase Analytics (G-3KTSFQYDKM on kakobuywebsite3) */
+/* kakobuylinkfind — GA4 / Firebase Analytics (G-3KTSFQYDKM on kakobuywebsite3) */
 (function () {
   var MEASUREMENT_ID = "G-3KTSFQYDKM";
   window.KF = window.KF || {};

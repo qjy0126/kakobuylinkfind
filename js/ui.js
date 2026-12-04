@@ -29,7 +29,7 @@
             </span>
             <span class="brand-copy">
               <strong>kakobuy<span>spreadsheet</span></strong>
-              <small>www.kakobuyqclink.com</small>
+              <small>www.kakobuylinkfind.com</small>
             </span>
           </a>
           <nav class="nav">
@@ -116,7 +116,7 @@
         <div class="wrap">
           <div class="footer-grid">
             <div class="footer-col">
-              <a class="footer-brand" href="${KF.asset("")}">Kakobuy QC Link</a>
+              <a class="footer-brand" href="${KF.asset("")}">Kakobuy Spreadsheet</a>
               <p>${t("footer_blurb")}</p>
             </div>
             <div class="footer-col">

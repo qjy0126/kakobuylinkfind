@@ -1,5 +1,11 @@
-name = "kakobuyqclink"
+name = "kakobuylinkfind"
 compatibility_date = "2026-09-16"
+workers_dev = true
+
+routes = [
+  { pattern = "kakobuylinkfind.com", custom_domain = true },
+  { pattern = "www.kakobuylinkfind.com", custom_domain = true }
+]
 
 [assets]
 directory = "."
