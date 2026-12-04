@@ -43,7 +43,14 @@ button { cursor: pointer; }
 }
 .hero-sheet-inner {
   max-width: 920px;
+  margin: 0 auto;
   text-align: center;
+}
+.hero--sheet .hero-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 .hero--sheet h1 {
   margin: 0 0 14px;
