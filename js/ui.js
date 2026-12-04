@@ -20,7 +20,7 @@
     const lang = (KF.i18n && KF.i18n.lang) || "en";
     const cur = (KF.i18n && KF.i18n.currency) || "USD";
     return `
-      <div class="promo-bar">⚠️ Google rankings fluctuate daily! Bookmark this page (Ctrl+D) or Save it to your mobile Home Screen to keep the 2026 links ready. 🔥</div>
+      <div class="promo-bar">⚠️ Google rankings fluctuate daily! Bookmark this page (Ctrl+D) or Save it to your mobile Home Screen to keep the 2027 links ready. 🔥</div>
       <header class="site-header">
         <div class="wrap header-row">
           <button class="menu-btn" data-open="nav" aria-label="Menu">☰</button>

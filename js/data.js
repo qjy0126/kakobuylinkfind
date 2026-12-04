@@ -13,7 +13,7 @@ if (!document.querySelector('script[src*="js/analytics.js"]')) {
 }
 
 KF.site = {
-  name: "Kakobuy Spreadsheet 2026",
+  name: "Kakobuy Spreadsheet 2027",
   domain: "kakobuylinkfind.com",
   origin: "https://kakobuylinkfind.com",
   updated: "Dec 4, 2026",
@@ -21,7 +21,8 @@ KF.site = {
 };
 
 KF.productImgCdn = "https://cdn.jsdelivr.net/gh/qjy0126/kakobuyqcsheets@main/";
-KF.useRemoteProducts = !/^(localhost|127\.0\.0\.1)$/i.test(location.hostname);
+// Always use CDN for product thumbs (local img/products is not shipped).
+KF.useRemoteProducts = true;
 
 KF.asset = (path) => {
   const s = String(path || "");
