@@ -37,6 +37,50 @@ button { cursor: pointer; }
 
 .wrap { width: min(var(--max), calc(100% - 32px)); margin: 0 auto; }
 
+.hero--sheet {
+  padding: 42px 0 28px;
+  background: linear-gradient(180deg, #fff 0%, #fff5f6 55%, var(--bg) 100%);
+}
+.hero-sheet-inner {
+  max-width: 920px;
+  text-align: center;
+}
+.hero--sheet h1 {
+  margin: 0 0 14px;
+  font-family: "Space Grotesk", Manrope, sans-serif;
+  font-size: clamp(28px, 4.2vw, 44px);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  color: #243447;
+}
+.hero--sheet .lede {
+  margin: 0 auto 22px;
+  max-width: 720px;
+  color: var(--muted);
+  font-size: 16px;
+}
+.hero-cta-main {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  padding: 14px 22px;
+  border-radius: 10px;
+  box-shadow: 0 10px 24px rgba(251, 40, 64, 0.25);
+}
+.hero-cta-main:hover { background: var(--accent-2); color: #fff; }
+.hero-sheet-note {
+  margin: 18px auto 0;
+  max-width: 760px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.hero-sheet-note a { color: var(--accent); font-weight: 700; text-decoration: underline; }
+.hero-protip { display: inline; }
+
 .promo-bar {
   background: #ffe566;
   color: #1a1214;

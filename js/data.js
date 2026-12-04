@@ -116,21 +116,22 @@ KF.authors = {
     slug: "kakospreadsheet",
     name: "kakospreadsheet",
     byline: "Editor of Kakobuy Spreadsheet on kakobuylinkfind.com",
-    bio: "Notes on browsing this QC Link catalog — converters, filters, and how to open a find on Kakobuy.",
+    bio: "Notes on browsing this Spreadsheet catalog — converters, filters, and how to open a find on Kakobuy.",
   },
 };
 
 KF.posts = [
-  { slug: "catalog-not-cells", author: "kakospreadsheet", title: "Why a QC Link catalog beats a raw sheet", date: "2026-10-12", excerpt: "Sheets stall on phones. Cards with photos, QC flags, and live links do not.", body: ["Google Sheets is fine as a dump. It is a weak storefront on mobile.", "Kakobuy Spreadsheet on kakobuylinkfind.com keeps the same kind of row — title, price, source, QC — as something you can actually browse.", "Keep a sheet as backup if you want. Shop here."] },
+  { slug: "catalog-not-cells", author: "kakospreadsheet", title: "Why a Spreadsheet catalog beats a raw sheet", date: "2026-10-12", excerpt: "Sheets stall on phones. Cards with photos, QC flags, and live links do not.", body: ["Google Sheets is fine as a dump. It is a weak storefront on mobile.", "Kakobuy Spreadsheet on kakobuylinkfind.com keeps the same kind of row — title, price, source, QC — as something you can actually browse.", "Keep a sheet as backup if you want. Shop here."] },
   { slug: "read-qc", author: "kakospreadsheet", title: "How to read warehouse QC before you ship", date: "2026-10-08", excerpt: "QC is a chance to catch glue and sizing issues while the item is still in the warehouse.", body: ["Ask for logos, stitching, and size tags. Wide shots hide the defects that cause returns.", "Compare warehouse photos to the seller listing, not to a campaign image.", "Message the agent before the parcel is sealed."] },
   { slug: "first-order", author: "kakospreadsheet", title: "First Kakobuy order: paste, pay, QC, ship", date: "2026-10-03", excerpt: "This site is a directory. Checkout always happens on Kakobuy.", body: ["Open a find on this catalog, then continue on Kakobuy.", "Pay the agent. The seller ships to the warehouse, not your door.", "Review QC, then submit a parcel. Quotes depend on weight and line."] },
   { slug: "filters", author: "kakospreadsheet", title: "Use the link converter from Discord drops", date: "2026-09-28", excerpt: "Paste Taobao / Weidian / 1688 URLs and jump straight into Kakobuy.", body: ["Copy the marketplace link from a thread or sheet.", "Paste it into the converter on kakobuylinkfind.com.", "Open the Kakobuy details page — no manual rewrite needed."] },
 ];
 
 KF.faqs = [
-  { q: "What is Kakobuy Spreadsheet?", a: "An independent catalog that turns spreadsheet-style finds into browsable product cards with QC notes, then sends you to Kakobuy for checkout." },
-  { q: "How does Kakobuy fit in?", a: "Kakobuy is the agent — purchase, warehouse, QC, consolidation, and shipping. kakobuylinkfind.com only helps you find and open listings." },
-  { q: "Are QC photos available?", a: "Many rows include QC reference photos. Warehouse QC from Kakobuy appears after the item arrives at the warehouse." },
+  { q: "What is the Kakobuy Spreadsheet website?", a: "A curated shopping directory on kakobuylinkfind.com that turns spreadsheet links into a faster catalog with product previews and QC photos, then sends you to Kakobuy for checkout." },
+  { q: "What is the relationship between this site and Kakobuy?", a: "This site is an independent product discovery platform. Kakobuy handles purchasing, warehouse storage, QC inspection, parcel consolidation, and international delivery." },
+  { q: "Are QC photos available?", a: "Many listings include QC reference photos so buyers can review materials, stitching, logos, and sizing before ordering." },
+  { q: "Are there benefits for first-time Kakobuy users?", a: "New users can often unlock coupon packages. Use code KAKOCARE for a special care package with shipping vouchers when available." },
   { q: "How much is shipping?", a: "It depends on weight, volume, destination, and line. Use Kakobuy’s estimator after items are in the warehouse." },
   { q: "How long does delivery take?", a: "Many parcels land in 7–20 days after dispatch. Customs and holidays can stretch that." },
   { q: "What if I am unhappy with an item?", a: "Contact Kakobuy support with the order ID and QC photos, ideally while the item is still in the warehouse." },
