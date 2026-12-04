@@ -159,6 +159,7 @@ def head(title: str, description: str, canonical: str, extra: str = "") -> str:
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="{escape(canonical)}" />
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Kakobuy Spreadsheet" />
   <meta property="og:title" content="{escape(title)}" />
   <meta property="og:description" content="{escape(description)}" />
   <meta property="og:url" content="{escape(canonical)}" />
@@ -355,10 +356,10 @@ def main() -> None:
     write(
         ROOT / "finds" / "index.html",
         shop_page(
-            "All finds on Kakobuy Spreadsheet",
+            "Kakobuy Spreadsheet | All Finds with QC Photos",
             f"Browse {len(finds)} Kakobuy Spreadsheet finds with USD prices, QC flags and direct Kakobuy links.",
             abs_url("/finds/"),
-            "All Kakobuy Spreadsheet finds",
+            "Kakobuy Spreadsheet | All Finds",
             "The full catalog in one grid — newest first, priced in USD, each card opening on Kakobuy.",
             finds,
             'data-page="shop"',
@@ -371,10 +372,10 @@ def main() -> None:
         write(
             ROOT / slug / "index.html",
             shop_page(
-                f"{label} on Kakobuy Spreadsheet",
+                f"Kakobuy Spreadsheet {label} | QC Finds",
                 f"Browse {len(items)} {label.lower()} finds on the Kakobuy Spreadsheet — USD prices, QC flags, and Kakobuy links.",
                 abs_url(f"/{slug}/"),
-                f"{label} on Kakobuy Spreadsheet",
+                f"Kakobuy Spreadsheet {label}",
                 intro,
                 items,
                 f'data-page="shop" data-cat="{slug}"',
@@ -392,14 +393,14 @@ def main() -> None:
     write(
         ROOT / "brands" / "index.html",
         head(
-            "Brands on Kakobuy Spreadsheet",
+            "Kakobuy Spreadsheet Brands | QC Finds",
             "Browse Kakobuy Spreadsheet finds by brand: Nike, Jordan, Chrome Hearts and more.",
             abs_url("/brands/"),
         )
         + f"""<body data-page="brands">
   <main class="wrap catalog">
     <div class="catalog-intro">
-      <h1>Brands on Kakobuy Spreadsheet</h1>
+      <h1>Kakobuy Spreadsheet Brands</h1>
       <p>Jump into a brand grid instead of searching a 15,000-row sheet. Every card still opens on Kakobuy.</p>
     </div>
     <div class="cat-grid" id="brand-grid">
@@ -416,10 +417,10 @@ def main() -> None:
         write(
             ROOT / "brands" / bslug / "index.html",
             shop_page(
-                f"{name} on Kakobuy Spreadsheet",
+                f"Kakobuy Spreadsheet {name} | QC Finds",
                 f"Browse {len(items)} {name} finds on the Kakobuy Spreadsheet with USD prices and Kakobuy links.",
                 abs_url(f"/brands/{bslug}/"),
-                f"{name} on Kakobuy Spreadsheet",
+                f"Kakobuy Spreadsheet {name}",
                 f"{name} listings from Weidian, Taobao and 1688. Preview photos here, then order on Kakobuy.",
                 items,
                 f'data-page="shop" data-brand="{bslug}"',

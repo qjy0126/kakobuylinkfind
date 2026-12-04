@@ -41,7 +41,7 @@ def main() -> None:
     page_specs: list[tuple[str, str, str]] = [
         ("/", "daily", "1.0"),
         ("/finds/", "daily", "0.9"),
-        ("/shop.html", "daily", "0.8"),
+        # shop.html is a noindex redirect — omit from sitemap
         ("/brands/", "weekly", "0.8"),
         ("/guides.html", "weekly", "0.7"),
         ("/guide.html", "monthly", "0.5"),
