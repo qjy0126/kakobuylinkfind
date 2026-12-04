@@ -23,32 +23,33 @@ def write(path: Path, text: str) -> None:
     path.write_text(text, encoding="utf-8")
 
 
-def urlset(entries: list[tuple[str, str, str, str]]) -> str:
+def urlset(entries: list[tuple[str, str, str]]) -> str:
+    # Match kakobuyqcsheets format: loc + lastmod + changefreq (no priority).
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
     ]
-    for loc, lastmod, freq, pri in entries:
+    for loc, lastmod, freq in entries:
         lines.append(
             f"  <url><loc>{escape(loc)}</loc><lastmod>{lastmod}</lastmod>"
-            f"<changefreq>{freq}</changefreq><priority>{pri}</priority></url>"
+            f"<changefreq>{freq}</changefreq></url>"
         )
     lines.append("</urlset>")
     return "\n".join(lines) + "\n"
 
 
 def main() -> None:
-    page_specs: list[tuple[str, str, str]] = [
-        ("/", "daily", "1.0"),
-        ("/finds/", "daily", "0.9"),
+    page_specs: list[tuple[str, str]] = [
+        ("/", "daily"),
+        ("/finds/", "daily"),
         # shop.html is a noindex redirect — omit from sitemap
-        ("/brands/", "weekly", "0.8"),
-        ("/guides.html", "weekly", "0.7"),
-        ("/guide.html", "monthly", "0.5"),
-        ("/about.html", "monthly", "0.5"),
-        ("/author.html", "monthly", "0.4"),
-        ("/privacy.html", "monthly", "0.3"),
-        ("/terms.html", "monthly", "0.3"),
+        ("/brands/", "weekly"),
+        ("/guides.html", "weekly"),
+        ("/guide.html", "monthly"),
+        ("/about.html", "monthly"),
+        ("/author.html", "monthly"),
+        ("/privacy.html", "monthly"),
+        ("/terms.html", "monthly"),
     ]
     cats = [
         "shoes", "t-shirts", "hoodies", "jackets", "pants", "sets", "jersey",
@@ -57,22 +58,22 @@ def main() -> None:
     ]
     for c in cats:
         if (ROOT / c / "index.html").exists():
-            page_specs.append((f"/{c}/", "daily", "0.8"))
+            page_specs.append((f"/{c}/", "daily"))
 
     for b in sorted(
         p.name
         for p in (ROOT / "brands").iterdir()
         if p.is_dir() and (p / "index.html").exists()
     ):
-        page_specs.append((f"/brands/{b}/", "weekly", "0.6"))
+        page_specs.append((f"/brands/{b}/", "weekly"))
 
     seen: set[str] = set()
-    pages: list[tuple[str, str, str, str]] = []
-    for path, freq, pri in page_specs:
+    pages: list[tuple[str, str, str]] = []
+    for path, freq in page_specs:
         if path in seen:
             continue
         seen.add(path)
-        pages.append((abs_url(path), TODAY, freq, pri))
+        pages.append((abs_url(path), TODAY, freq))
     write(ROOT / "sitemap-pages.xml", urlset(pages))
 
     items = sorted(
@@ -81,7 +82,7 @@ def main() -> None:
         if p.is_dir() and (p / "index.html").exists()
     )
     products = [
-        (abs_url(f"/item/{slug}/"), TODAY, "weekly", "0.6") for slug in items
+        (abs_url(f"/item/{slug}/"), TODAY, "weekly") for slug in items
     ]
 
     sm_dir = ROOT / "sitemaps"

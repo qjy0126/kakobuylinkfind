@@ -1,24 +1,12 @@
-# kakobuylinkfind.com — Kakobuy Spreadsheet catalog
+# Allow search engines and AI crawlers to read this catalog.
 User-agent: *
 Allow: /
 
-# Parameter variants canonicalize to clean URLs.
+# Search and sort variants canonicalise back to the clean URL.
 Disallow: /*?q=
 Disallow: /*?page=
 Disallow: /*?sort=
 Disallow: /*?qc=
-Disallow: /*?brand=
-Disallow: /*?cat=
-
-# Major search / AI crawlers
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: DuckDuckBot
-Allow: /
 
 User-agent: GPTBot
 Allow: /
@@ -44,17 +32,20 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-User-agent: Applebot
+User-agent: Googlebot
 Allow: /
 
-User-agent: Applebot-Extended
+User-agent: Bingbot
 Allow: /
 
 User-agent: CCBot
 Allow: /
 
+User-agent: Applebot-Extended
+Allow: /
+
 User-agent: Bytespider
 Allow: /
 
-# Primary sitemap index (pages + 7099 product URLs)
 Sitemap: https://kakobuylinkfind.com/sitemap.xml
+Sitemap: https://kakobuylinkfind.com/sitemap-index.xml
