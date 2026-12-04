@@ -20,16 +20,17 @@
     const lang = (KF.i18n && KF.i18n.lang) || "en";
     const cur = (KF.i18n && KF.i18n.currency) || "USD";
     return `
+      <div class="promo-bar">⚠️ Google rankings fluctuate daily! Bookmark this page (Ctrl+D) or Save it to your mobile Home Screen to keep the 2026 links ready. 🔥</div>
       <header class="site-header">
         <div class="wrap header-row">
           <button class="menu-btn" data-open="nav" aria-label="Menu">☰</button>
           <a class="brand" href="${KF.asset("")}">
             <span class="brand-mark">
-              <img src="${KF.asset("img/logo-k.png")}" alt="kakobuyspreadsheet" />
+              <img src="${KF.asset("img/logo-k.png")}" alt="Kakobuy Spreadsheet" />
             </span>
             <span class="brand-copy">
-              <strong>kakobuy<span>spreadsheet</span></strong>
-              <small>www.kakobuylinkfind.com</small>
+              <strong class="brand-name">Kakobuy Spreadsheet</strong>
+              <span class="brand-domain">www.kakobuylinkfind.com</span>
             </span>
           </a>
           <nav class="nav">

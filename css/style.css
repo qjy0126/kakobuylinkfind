@@ -37,6 +37,15 @@ button { cursor: pointer; }
 
 .wrap { width: min(var(--max), calc(100% - 32px)); margin: 0 auto; }
 
+.promo-bar {
+  background: #ffe566;
+  color: #1a1214;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 12px;
+  line-height: 1.35;
+}
 .site-header {
   position: sticky;
   top: 0;
@@ -80,14 +89,25 @@ button { cursor: pointer; }
   line-height: 1.05;
   transform: translateY(5px);
 }
-.brand-copy strong {
+.brand-copy strong,
+.brand-name {
   font-family: "Space Grotesk", Manrope, sans-serif;
   font-size: 21px;
   font-weight: 800;
-  color: var(--accent);
+  color: var(--ink);
   letter-spacing: -0.03em;
 }
 .brand-copy strong span { color: var(--ink); font-weight: 700; }
+.brand-domain {
+  display: block;
+  margin-top: 2px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  line-height: 1.2;
+}
 .brand-copy small {
   margin-top: 3px;
   font-family: Manrope, sans-serif;
